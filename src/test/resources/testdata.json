@@ -1,0 +1,26 @@
+
+{
+  "validLogin": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "invalidLogin": {
+    "username": "wrong_user_qa",
+    "password": "wrong_password_qa"
+  },
+  "employeeSearch": {
+    "firstName": "Linda",
+    "lastName": "Anderson",
+    "fullName": "Linda Anderson"
+  },
+  "nonExistingEmployee": {
+    "name": "ZZZ_NoSuchEmployee_48291"
+  },
+  "newEmployee": {
+    "firstName": "AutoQA",
+    "lastNamePrefix": "Parallel"
+  },
+  "emptyFirstNameEmployee": {
+    "lastName": "RequiredCheck"
+  }
+}
